@@ -1,8 +1,5 @@
-Here's a **professional README** template for a **Movie Search Website**, written in Markdown format. This version assumes your project is built with typical modern web technologies (e.g., React, Node.js, API integration with OMDB or TMDB), but you can customize the tech stack section if needed.
 
----
 
-````markdown
 # 🎬 Movie Search Website
 
 A modern and responsive web application that allows users to search for movies, view detailed information, and explore popular titles using data from a public movie API.
@@ -129,4 +126,5 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 Would you like me to tailor it for a **specific stack** (e.g., Vue.js, Flask, Django), or for **deployment on platforms like Vercel or Netlify**?
 ```
+
 
